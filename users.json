@@ -3,7 +3,7 @@
         "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918": {
             "passHash": "ec9ed1028658954800384d1e81739edab40f5b5df177d38a8b5ea28b7d9254e0",
             "role": "School Admin",
-            "status": "active",
+            "status": "blocked",
             "message": "Your school account has been blocked. Contact support."
         },
         "aa9106344ac0e5619205bd0407815eab2ec286e582822bb04a2d55bfca5ee66c": {
