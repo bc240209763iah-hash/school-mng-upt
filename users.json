@@ -1,8 +1,10 @@
 {
-  "users": {
-    "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918": {
-      "status": "blocked",
-      "message": "Your school account has been blocked. Contact support."
+    "users": {
+        "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918": {
+            "passHash": "ec9ed1028658954800384d1e81739edab40f5b5df177d38a8b5ea28b7d9254e0",
+            "role": "School Admin",
+            "status": "active",
+            "message": "Your school account has been blocked. Contact support."
+        }
     }
-  }
 }
